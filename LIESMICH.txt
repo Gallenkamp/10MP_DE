@@ -1,0 +1,67 @@
+10 Million Pixels - Deutsche Übersetzung (inoffiziell)
+======================================================
+
+Fügt dem Spiel "10 Million Pixels" Deutsch als vierte Sprache hinzu.
+Englisch, Japanisch und Chinesisch bleiben unverändert erhalten.
+
+Passend für: Spielversion 1.0 (Steam-Build 27293757)
+
+
+INSTALLATION
+------------
+1. Spiel beenden.
+2. Dieses Archiv in einen beliebigen Ordner entpacken.
+3. install.bat doppelklicken.
+   Das Programm findet den Spielordner selbst, legt ein Backup an und
+   installiert die Übersetzung.
+4. Spiel starten > Einstellungen > Sprache > "Deutsch"
+   (oder im Hauptmenü unten links auf die deutsche Flagge klicken).
+
+Falls der Spielordner nicht gefunden wird, in PowerShell aufrufen:
+   .\install.ps1 -GameDir "D:\...\steamapps\common\10 Million Pixels"
+
+Falls Windows SmartScreen warnt: "Weitere Informationen" > "Trotzdem ausführen".
+Der Inhalt von install.ps1 ist reiner Text und kann vorher gelesen werden.
+
+
+DEINSTALLATION
+--------------
+uninstall.bat doppelklicken. Die Originaldateien werden aus dem Backup
+wiederhergestellt und die deutschen Dateien entfernt.
+
+
+NACH EINEM SPIEL-UPDATE
+-----------------------
+Ein Update überschreibt die Übersetzung meist teilweise. install.bat prüft die
+Spielversion und bricht bei einer unbekannten Version ab, ohne etwas zu
+verändern. Dann bitte auf eine neue Version der Übersetzung warten.
+Falls das Spiel nach einem Update nicht mehr richtig läuft:
+Steam > Rechtsklick auf das Spiel > Eigenschaften > Installierte Dateien >
+"Spieldateien auf Fehler überprüfen".
+
+
+WAS WIRD VERÄNDERT?
+-------------------
+Im Ordner "10 Million Pixels_Data":
+  neu:      StreamingAssets\aa\StandaloneWindows64\localization-string-tables-german(de)_assets_all.bundle
+  neu:      StreamingAssets\aa\StandaloneWindows64\localization-locales-german_assets_all.bundle
+  neu:      Managed\GermanLanguagePatch.dll
+  geändert: StreamingAssets\aa\catalog.bin           (deutsche Einträge ergänzt)
+  geändert: ScriptingAssemblies.json                 (ein Eintrag ergänzt)
+  geändert: RuntimeInitializeOnLoads.json            (ein Eintrag ergänzt)
+Backup der Originale: "<Spielordner>\GermanPatch_Backup"
+
+Die Datei GermanLanguagePatch.dll wird gebraucht, weil das Spiel intern fest
+auf drei Sprachen ausgelegt ist (Sprachmenü, Flaggen, Icon-Positionen in den
+Ball-Infofenstern). Sie ergänzt dort Deutsch. Quellcode und Bauanleitung:
+siehe Projektseite.
+
+
+RECHTLICHES
+-----------
+Inoffizielle Fan-Übersetzung. Der Ersteller hat keinerlei Rechte an dem Spiel
+"10 Million Pixels". Das Projekt steht in keiner Verbindung zu BATTLE LAB und
+wird von ihnen weder unterstützt noch geprüft. Alle Rechte am Spiel liegen bei
+den jeweiligen Rechteinhabern. Funktioniert nur mit einer legal erworbenen Kopie
+des Spiels. Nutzung auf eigene Gefahr.
+Fehler in der Übersetzung bitte auf der Projektseite melden, nicht beim Entwickler.
